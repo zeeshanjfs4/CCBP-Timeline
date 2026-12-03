@@ -1,0 +1,50 @@
+/* Write your CSS here */
+.project-card {
+  width: 100%;
+  padding: 20px;
+}
+
+.project-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.project-title-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-title {
+  color: #1e293b;
+  font-size: 24px;
+}
+
+.project-duration-container {
+  display: flex;
+  align-items: center;
+}
+
+.calendar-icon {
+  color: #171f46;
+  font-size: 18px;
+  margin-right: 6px;
+}
+
+.duration {
+  color: #171f46;
+  font-size: 14px;
+}
+
+.project-description {
+  color: #1e293b;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.visit-link {
+  color: #0967d2;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+}

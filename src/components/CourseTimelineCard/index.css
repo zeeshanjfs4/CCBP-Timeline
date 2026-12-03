@@ -1,0 +1,51 @@
+/* Write your CSS here */
+.course-card {
+  width: 100%;
+  padding: 20px;
+}
+
+.course-title {
+  color: #1e293b;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.course-duration-container {
+  display: flex;
+  align-items: center;
+}
+
+.clock-icon {
+  color: #171f46;
+  font-size: 18px;
+  margin-right: 6px;
+}
+
+.duration {
+  color: #171f46;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.course-description {
+  color: #1e293b;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+  list-style-type: none;
+}
+
+.tag-item {
+  background-color: #e2e8f0;
+  color: #1e293b;
+  padding: 6px 10px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
